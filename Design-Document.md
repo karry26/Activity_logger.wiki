@@ -1,3 +1,3 @@
 #  Software Design Description
 
-# ACTIVITY
+##  Activity Logger
