@@ -15,8 +15,8 @@ Activity logger is based on XAMPP. On backend Apache HTTP and Mysql database scr
 * Store professional info of all users.
 ## Detailed Design
 ### Components:
-* Connect.php - connects our app to MySQL server
-* Index.php - main page for login/ sign up
-* Dashboard.php - main dashboard for logged in user
-* Project-login.php actions file for logging in and checking from MySQL database
-* Project-signup.php action file for creating a new user and saving in database
+* Connect.php- Connects our app to MySQL server
+* Index.php- Main page for login/ sign up
+* Dashboard.php- Main dashboard for logged in user
+* Project-login.php- Actions file for logging in and checking from MySQL database
+* Project-signup.php- Action file for creating a new user and saving in database
