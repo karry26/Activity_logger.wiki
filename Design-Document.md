@@ -20,5 +20,9 @@ Activity logger is based on XAMPP. On backend Apache HTTP and Mysql database scr
 * Dashboard.php- Main dashboard for logged in user.
 * Project-login.php- Actions file for logging in and checking from MySQL database.
 * Project-signup.php- Action file for creating a new user and saving in database.
-* /css -Contains all style sheets used.
-
+* sqlfile.sql- Mysql dump file for the web-app.
+* /css- Contains all style sheets used.
+* /js- Contains all javascripts.
+* /pics- Contains all the images used.
+### Databases:
+Using a schema for users. 
