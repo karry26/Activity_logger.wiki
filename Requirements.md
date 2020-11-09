@@ -14,4 +14,5 @@ The server can be set up and run on any recent version of Linux, provided with t
 * Apache 4.5 or later
 * PHP 5.6
 * MariaDB 10.3 or later
+
 The UI website can run on any OS on recent versions of graphical browsers supporting HTML5.
