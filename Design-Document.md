@@ -26,3 +26,5 @@ Activity logger is based on XAMPP. On backend Apache HTTP and Mysql database scr
 * /pics- Contains all the images used.
 ### Databases:
 Using a schema for users. 
+## References:
+1. [Template for Design Document.](https://students.iitmandi.ac.in/moodle/mod/folder/view.php?id=26353)
